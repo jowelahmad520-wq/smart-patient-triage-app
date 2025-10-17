@@ -1,0 +1,7 @@
+cd smart-patient-triage-app
+git init
+git add .
+git commit -m "Initial commit: PWA + app template"
+git branch -M main
+git remote add origin https://github.com/তোমার-username/smart-patient-triage-app.git
+git push -u origin main
